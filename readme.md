@@ -1,4 +1,4 @@
-# UNIVERSAL API DDOS
+# Universal API DDos
 
 > A simple, multi-threaded stress-testing and rate-limit detection tool for HTTP APIs. Send a configurable number of concurrent requests and see whether a target enforces anti-DDoS or rate-limiting protections.
 
